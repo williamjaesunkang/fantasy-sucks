@@ -14,12 +14,13 @@ using namespace std;
 struct Player {
     string name;
     string position;
+    string team;
     float points;
 };
 
 int main () {
 
-    ifstream file("fantasy-sucks/FFBall.txt"); // Hiding the file address on my computer just trust me it all works fine
+    ifstream file("file directory"); // Hiding the file address on my computer just trust me it all works fine
     if (!file) {
         cerr << "File does not exist!" << endl;
         return 1;
@@ -45,7 +46,7 @@ int main () {
     }=
 
 */
-    for ( int i = 1 ; file >> p.position >> p.points ; i++) {   // reads "WR" and 16.2; stops when the file runs out
+    for ( int i = 1 ; file >> p.position >> p.points >> p.team; i++) {   // reads "WR" and 16.2; stops when the file runs out
         getline(file >> ws, p.name);           // reads "Ja'Marr Chase"
         // cout << i << " " << p.name << " (" << p.position << ") " << p.points << endl;
         roster.push_back(p);
@@ -61,7 +62,7 @@ int main () {
     // iterates through the 'roster' vector to produce the same list as the previous for loop
     // i'd rather show the user a clean sorted list rather than the garbage i pulled from sleeper
     for ( Player pl : roster ) {
-        cout << pl.name << " (" << pl.position << ") " << pl.points << endl;
+        cout << pl.name << " " << pl.team << " (" << pl.position << ") " << pl.points << endl;
     }
 
     /* 
@@ -84,9 +85,9 @@ int main () {
     lineup["FLEX"] = 3;
     lineup["DEF"]  = 1;
 
-    // the first order of business, as ive sorted the list in descending order, is to just pick the positions, see if they filled the positional
-    // requirement and then move onto the next position
-    // one of my big concerns is that since the list is already sorted... if i were to change the order around maybe it wouldnt produce the same team?
+// the first order of business, as ive sorted the list in descending order, is to just pick the positions, see if they filled the positional
+// requirement and then move onto the next position
+// one of my big concerns is that since the list is already sorted... if i were to change the order around maybe it wouldnt produce the same team?
     for (Player pl : roster) {
         if ( lineup[pl.position] > 0 ) {
             starters.push_back(pl);
@@ -111,20 +112,21 @@ int main () {
     // so much aura showing my bum starting lineup
     // realizing now that i didn't include their teams
     // will do that later im too tired
+    // update: i did it
     cout << endl << "Now Showing Starting Lineup." << endl;
 
     for ( Player pl : starters ) {
-        cout << pl.name << " (" << pl.position << ") " << pl.points << endl;
+        cout << pl.name << " " << pl.team << " (" << pl.position << ") " << pl.points << endl;
     }
 
     // i hate these guys
     cout << endl;
     cout << endl << "Now Showing Bench." << endl;
     for ( Player pl : bench ) {
-        cout << pl.name << " (" << pl.position << ") " << pl.points << endl;
+        cout << pl.name << " " << pl.team << " (" << pl.position << ") " << pl.points << endl;
     }
-
 
     file.close();
     return 0;
 }
+
