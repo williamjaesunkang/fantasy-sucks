@@ -1,28 +1,28 @@
-QB 0.00 Lamar Jackson
-QB 17.02 C.J. Stroud
-QB 17.98 Sam Darnold
-RB 0.00 Sione Vaki
-RB 0.00 De'Von Achane
-RB 5.10 Emanuel Wilson
-RB 7.42 Justice Hill
-RB 13.22 D'Andre Swift
-RB 14.18 Chase Brown
-WR 0.00 Jayden Higgins
-WR 0.00 Chimere Dike
-WR 0.00 De'Zhaun Stribling
-WR 0.00 Brandon Aiyuk
-WR 4.35 Josh Cameron
-WR 4.46 Xavier Worthy
-WR 6.03 Makai Lemon
-WR 6.62 Cooper Kupp
-WR 6.89 Keon Coleman
-WR 8.74 Devaughn Vele
-WR 9.16 Harrison Wallace III
-WR 10.43 Konata Mumpfield
-WR 14.61 Nico Collins
-WR 16.51 Zay Flowers
-TE 6.00 Sam Roush
-TE 7.48 AJ Barner
-TE 9.65 Sam LaPorta
-DEF 5.26 Philadelphia Eagles
-DEF 11.92 Seattle Seahawks
+QB 0.00 BAL Lamar Jackson
+QB 16.91 HOU C.J. Stroud
+QB 17.08 SEA Sam Darnold
+RB 0.00 DET Sione Vaki
+RB 0.00 MIA De'Von Achane
+RB 5.09 SEA Emanuel Wilson
+RB 7.43 BAL Justice Hill
+RB 13.20 CHI D'Andre Swift
+RB 15.92 CIN Chase Brown
+WR 0.00 HOU Jayden Higgins
+WR 0.00 TEN Chimere Dike
+WR 0.00 SF De'Zhaun Stribling
+WR 0.00 WAS Brandon Aiyuk
+WR 4.32 KC Xavier Worthy
+WR 4.33 JAX Josh Cameron
+WR 6.03 PHI Makai Lemon
+WR 6.62 SEA Cooper Kupp
+WR 6.90 BUF Keon Coleman
+WR 8.75 NO Devaughn Vele
+WR 9.16 ARI Harrison Wallace III
+WR 10.42 LAR Konata Mumpfield
+WR 14.53 HOU Nico Collins
+WR 16.53 BAL Zay Flowers
+TE 6.01 CHI Sam Roush
+TE 7.48 SEA AJ Barner
+TE 9.79 DET Sam LaPorta
+DEF 5.26 PHI Philadelphia Eagles
+DEF 11.92 SEA Seattle Seahawks
