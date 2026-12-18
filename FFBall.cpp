@@ -20,7 +20,7 @@ struct Player {
 
 int main () {
 
-    ifstream file("file directory"); // Hiding the file address on my computer just trust me it all works fine
+    ifstream file("file directory/blah blah blah/FFBall.txt"); // Hiding the file address on my computer just trust me it all works fine
     if (!file) {
         cerr << "File does not exist!" << endl;
         return 1;
